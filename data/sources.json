@@ -1,0 +1,22 @@
+{
+  "feeds": [
+    {
+      "name": "Scholarships360 Blog",
+      "category": "scholarship",
+      "url": "https://scholarships360.org/feed/",
+      "enabled": true
+    },
+    {
+      "name": "Study.eu News & Scholarships",
+      "category": "scholarship",
+      "url": "https://www.study.eu/feed",
+      "enabled": true
+    },
+    {
+      "name": "MIT OpenCourseWare Highlights",
+      "category": "educational_website",
+      "url": "https://ocw.mit.edu/rss/all/mit-allcourses.xml",
+      "enabled": false
+    }
+  ]
+}

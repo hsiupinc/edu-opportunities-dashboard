@@ -1,0 +1,438 @@
+{
+  "last_updated": "2026-12-10T04:14:07Z",
+  "items": [
+    {
+      "id": "sch-gates-2027",
+      "title": "The Gates Scholarship",
+      "category": "scholarship",
+      "organization": "Bill & Melinda Gates Foundation",
+      "summary": "Highly selective, last-dollar scholarship for outstanding, minority, high school seniors from low-income households.",
+      "deadline": "2027-09-15",
+      "grade_level": "High School Senior",
+      "award_or_cost": "Full cost of attendance",
+      "country": "United States",
+      "location": "United States",
+      "tags": [
+        "full-ride",
+        "merit",
+        "need-based"
+      ],
+      "url": "https://www.thegatesscholarship.org/scholarship",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-coca-cola-2027",
+      "title": "Coca-Cola Scholars Program",
+      "category": "scholarship",
+      "organization": "Coca-Cola Scholars Foundation",
+      "summary": "Achievement-based scholarship awarded to graduating high school seniors recognizing leadership, service, and academic excellence.",
+      "deadline": "2027-09-30",
+      "grade_level": "High School Senior",
+      "award_or_cost": "$20,000",
+      "country": "United States",
+      "location": "United States",
+      "tags": [
+        "leadership",
+        "merit",
+        "undergrad"
+      ],
+      "url": "https://www.coca-colascholarsfoundation.org/apply/",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-daad-germany",
+      "title": "DAAD Scholarships for International Students",
+      "category": "scholarship",
+      "organization": "German Academic Exchange Service (DAAD)",
+      "summary": "Official German scholarship database for bachelor's, master's, doctoral, and research stays at German universities.",
+      "deadline": null,
+      "grade_level": "Undergrad, Master's & PhD",
+      "award_or_cost": "Monthly stipend + travel/insurance",
+      "country": "Germany",
+      "location": "Germany",
+      "tags": [
+        "germany",
+        "daad",
+        "stipend",
+        "europe"
+      ],
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-deutschlandstipendium",
+      "title": "Deutschlandstipendium",
+      "category": "scholarship",
+      "organization": "Federal Ministry of Education and Research (Germany)",
+      "summary": "Merit-based scholarship supporting talented students of all nationalities enrolled at participating German universities.",
+      "deadline": null,
+      "grade_level": "Undergrad & Master's",
+      "award_or_cost": "EUR 300/month",
+      "country": "Germany",
+      "location": "Germany",
+      "tags": [
+        "germany",
+        "merit",
+        "europe"
+      ],
+      "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/de/services/english/english.html",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-chevening-uk",
+      "title": "Chevening Scholarships",
+      "category": "scholarship",
+      "organization": "UK Foreign, Commonwealth & Development Office",
+      "summary": "Fully funded UK government scholarships for one-year master's degrees at any UK university for emerging global leaders.",
+      "deadline": null,
+      "grade_level": "Master's / Graduate",
+      "award_or_cost": "Full tuition, flights & living stipend",
+      "country": "UK",
+      "location": "United Kingdom",
+      "tags": [
+        "uk",
+        "full-ride",
+        "masters",
+        "europe"
+      ],
+      "url": "https://www.chevening.org/scholarships/",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-british-council-great-uk",
+      "title": "GREAT Scholarships",
+      "category": "scholarship",
+      "organization": "British Council & UK Government",
+      "summary": "Postgraduate scholarships offering at least \u00a310,000 toward tuition fees for one-year taught master's courses across UK universities.",
+      "deadline": null,
+      "grade_level": "Master's / Graduate",
+      "award_or_cost": "Minimum \u00a310,000",
+      "country": "UK",
+      "location": "United Kingdom",
+      "tags": [
+        "uk",
+        "masters",
+        "british-council",
+        "europe"
+      ],
+      "url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-nl-scholarship",
+      "title": "NL Scholarship (formerly Holland Scholarship)",
+      "category": "scholarship",
+      "organization": "Dutch Ministry of Education & Nuffic",
+      "summary": "Grant for international students from outside the EEA who want to pursue a bachelor's or master's degree in the Netherlands.",
+      "deadline": null,
+      "grade_level": "Bachelor's & Master's",
+      "award_or_cost": "EUR 5,000 (first year)",
+      "country": "Netherlands",
+      "location": "Netherlands",
+      "tags": [
+        "netherlands",
+        "holland",
+        "europe"
+      ],
+      "url": "https://www.studyinnl.org/finances/nl-scholarship",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-eiffel-france",
+      "title": "France Excellence Eiffel Scholarship",
+      "category": "scholarship",
+      "organization": "French Ministry for Europe and Foreign Affairs / Campus France",
+      "summary": "Prestigious French government program supporting top international students in master's and PhD programs in France.",
+      "deadline": null,
+      "grade_level": "Master's & PhD",
+      "award_or_cost": "Monthly allowance + travel & insurance",
+      "country": "France",
+      "location": "France",
+      "tags": [
+        "france",
+        "campus-france",
+        "masters",
+        "phd",
+        "europe"
+      ],
+      "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-norway-norpart",
+      "title": "Study in Norway \u2014 Scholarships & Tuition Info",
+      "category": "scholarship",
+      "organization": "HK-dir (Norwegian Directorate for Higher Education and Skills)",
+      "summary": "Official portal for Norwegian public universities, exchange grants, EEA/Nordic funding, and institutional scholarships.",
+      "deadline": null,
+      "grade_level": "Undergrad, Master's & PhD",
+      "award_or_cost": "Varies by program / EEA tuition-free",
+      "country": "Norway",
+      "location": "Norway",
+      "tags": [
+        "norway",
+        "nordic",
+        "europe"
+      ],
+      "url": "https://studyinnorway.no/financing-your-studies",
+      "source": "Curated"
+    },
+    {
+      "id": "sch-erasmus-mundus",
+      "title": "Erasmus Mundus Joint Masters Scholarships",
+      "category": "scholarship",
+      "organization": "European Commission",
+      "summary": "EU-funded full scholarships to study an integrated international master's degree across multiple European universities.",
+      "deadline": null,
+      "grade_level": "Master's / Graduate",
+      "award_or_cost": "Full tuition + monthly stipend + travel",
+      "country": "Europe-wide",
+      "location": "EU (France, Germany, Netherlands, etc.)",
+      "tags": [
+        "europe",
+        "erasmus",
+        "full-ride",
+        "masters"
+      ],
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-mit-mites-2027",
+      "title": "MITES Summer",
+      "category": "summer_camp",
+      "organization": "MIT",
+      "summary": "Six-week residential STEM immersion program on the MIT campus for rising high school seniors.",
+      "deadline": "2027-02-01",
+      "grade_level": "High School Junior",
+      "award_or_cost": "Free (all expenses covered)",
+      "country": "United States",
+      "location": "Cambridge, MA",
+      "tags": [
+        "stem",
+        "free",
+        "residential"
+      ],
+      "url": "https://mites.mit.edu/discover-mites/mites-summer/",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-rsi-2027",
+      "title": "Research Science Institute (RSI)",
+      "category": "summer_camp",
+      "organization": "Center for Excellence in Education & MIT",
+      "summary": "Cost-free summer science & engineering research program combining coursework with hands-on mentorship.",
+      "deadline": "2027-01-15",
+      "grade_level": "High School Junior",
+      "award_or_cost": "Free",
+      "country": "United States",
+      "location": "Cambridge, MA",
+      "tags": [
+        "research",
+        "stem",
+        "free"
+      ],
+      "url": "https://www.cee.org/programs/research-science-institute",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-daad-summer-germany",
+      "title": "DAAD University Summer Courses in Germany",
+      "category": "summer_camp",
+      "organization": "DAAD",
+      "summary": "3-to-4-week summer language, regional studies, and specialized academic courses at German universities with scholarship support.",
+      "deadline": null,
+      "grade_level": "Undergrad & Master's",
+      "award_or_cost": "Scholarship grants available",
+      "country": "Germany",
+      "location": "Germany",
+      "tags": [
+        "germany",
+        "summer-school",
+        "daad",
+        "europe"
+      ],
+      "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-oslo-summer-norway",
+      "title": "University of Oslo International Summer School (ISS)",
+      "category": "summer_camp",
+      "organization": "University of Oslo",
+      "summary": "Six-week intensive academic summer program in Oslo covering Norwegian language, Nordic politics, energy, and human rights.",
+      "deadline": null,
+      "grade_level": "Undergrad & Graduate",
+      "award_or_cost": "Tuition + scholarships available",
+      "country": "Norway",
+      "location": "Oslo, Norway",
+      "tags": [
+        "norway",
+        "summer-school",
+        "oslo",
+        "europe"
+      ],
+      "url": "https://www.uio.no/english/studies/summerschool/",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-utrecht-summer-nl",
+      "title": "Utrecht Summer School",
+      "category": "summer_camp",
+      "organization": "Utrecht University & Partner Institutions",
+      "summary": "One of Europe's largest academic summer schools with 100+ short courses in science, social sciences, arts, and business.",
+      "deadline": null,
+      "grade_level": "High School, Undergrad & Grad",
+      "award_or_cost": "Varies by course",
+      "country": "Netherlands",
+      "location": "Utrecht, Netherlands",
+      "tags": [
+        "netherlands",
+        "summer-school",
+        "europe"
+      ],
+      "url": "https://utrechtsummerschool.nl/",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-oxford-uniq-uk",
+      "title": "Oxford UNIQ Summer School",
+      "category": "summer_camp",
+      "organization": "University of Oxford",
+      "summary": "Free academic residential and online access program for UK state-school students to experience Oxford undergraduate study.",
+      "deadline": null,
+      "grade_level": "Year 12 (UK)",
+      "award_or_cost": "Free",
+      "country": "UK",
+      "location": "Oxford, UK",
+      "tags": [
+        "uk",
+        "oxford",
+        "free",
+        "summer-school"
+      ],
+      "url": "https://www.uniq.ox.ac.uk/",
+      "source": "Curated"
+    },
+    {
+      "id": "camp-sciencespo-france",
+      "title": "Sciences Po Summer School & Pre-College",
+      "category": "summer_camp",
+      "organization": "Sciences Po Paris",
+      "summary": "Intensive summer programs in Paris (and online) in social sciences, international relations, and French language for university and high school students.",
+      "deadline": null,
+      "grade_level": "High School & University",
+      "award_or_cost": "Paid (financial aid available)",
+      "country": "France",
+      "location": "Paris, France",
+      "tags": [
+        "france",
+        "paris",
+        "summer-school",
+        "europe"
+      ],
+      "url": "https://www.sciencespo.fr/summer/en/",
+      "source": "Curated"
+    },
+    {
+      "id": "web-khan-academy",
+      "title": "Khan Academy",
+      "category": "educational_website",
+      "organization": "Khan Academy",
+      "summary": "Free, world-class courses in math, science, computing, and SAT/AP test prep with practice exercises.",
+      "deadline": null,
+      "grade_level": "K-12 & College",
+      "award_or_cost": "Free",
+      "country": "Online",
+      "location": "Online",
+      "tags": [
+        "math",
+        "sat-prep",
+        "free",
+        "self-paced"
+      ],
+      "url": "https://www.khanacademy.org/",
+      "source": "Curated"
+    },
+    {
+      "id": "web-mit-ocw",
+      "title": "MIT OpenCourseWare",
+      "category": "educational_website",
+      "organization": "MIT",
+      "summary": "Free, openly licensed lecture notes, problem sets, and video lectures from thousands of MIT courses.",
+      "deadline": null,
+      "grade_level": "High School & College",
+      "award_or_cost": "Free",
+      "country": "Online",
+      "location": "Online",
+      "tags": [
+        "university",
+        "stem",
+        "free",
+        "open-access"
+      ],
+      "url": "https://ocw.mit.edu/",
+      "source": "Curated"
+    },
+    {
+      "id": "web-study-in-europe",
+      "title": "Study in Europe (Official EU Portal)",
+      "category": "educational_website",
+      "organization": "European Commission",
+      "summary": "Official guide to higher education systems, tuition, visas, and scholarships across 30+ European countries.",
+      "deadline": null,
+      "grade_level": "Undergrad, Master's & PhD",
+      "award_or_cost": "Free",
+      "country": "Europe-wide",
+      "location": "Online / Europe",
+      "tags": [
+        "europe",
+        "directory",
+        "scholarships",
+        "free"
+      ],
+      "url": "https://education.ec.europa.eu/study-in-europe",
+      "source": "Curated"
+    },
+    {
+      "id": "web-futurelearn-uk",
+      "title": "FutureLearn (UK & Global Universities)",
+      "category": "educational_website",
+      "organization": "FutureLearn",
+      "summary": "Online courses and microcredentials from UK and European universities including Oxford, Leeds, Groningen, and Bergen.",
+      "deadline": null,
+      "grade_level": "High School, College & Adult",
+      "award_or_cost": "Free audit / paid certificates",
+      "country": "UK",
+      "location": "Online (UK-based)",
+      "tags": [
+        "uk",
+        "europe",
+        "mooc",
+        "online"
+      ],
+      "url": "https://www.futurelearn.com/",
+      "source": "Curated"
+    },
+    {
+      "id": "web-fun-mooc-france",
+      "title": "FUN-MOOC (France Universit\u00e9 Num\u00e9rique)",
+      "category": "educational_website",
+      "organization": "French Ministry of Higher Education",
+      "summary": "Free online courses offered by French universities and Grandes \u00c9coles in French and English.",
+      "deadline": null,
+      "grade_level": "High School, College & Adult",
+      "award_or_cost": "Free",
+      "country": "France",
+      "location": "Online (France)",
+      "tags": [
+        "france",
+        "mooc",
+        "free",
+        "europe"
+      ],
+      "url": "https://www.fun-mooc.fr/en/",
+      "source": "Curated"
+    }
+  ]
+}

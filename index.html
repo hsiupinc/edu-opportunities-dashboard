@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduPulse — Scholarships, Summer Camps & Learning Resources</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>EduPulse Dashboard</h1>
+        <p class="subtitle">College scholarships, summer camps, and free educational websites</p>
+      </div>
+      <div class="last-updated">
+        Updated: <span id="last-updated-text">—</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid" aria-label="Summary statistics">
+      <div class="stat-card">
+        <span class="stat-label">Total Opportunities</span>
+        <strong class="stat-value" id="stat-total">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Scholarships</span>
+        <strong class="stat-value" id="stat-scholarships">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Summer Camps</span>
+        <strong class="stat-value" id="stat-camps">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Educational Sites</span>
+        <strong class="stat-value" id="stat-websites">0</strong>
+      </div>
+      <div class="stat-card accent">
+        <span class="stat-label">Closing in 30 Days</span>
+        <strong class="stat-value" id="stat-closing-soon">0</strong>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="tabs" role="tablist" aria-label="Categories">
+        <button class="tab active" data-category="all">All</button>
+        <button class="tab" data-category="scholarship">Scholarships</button>
+        <button class="tab" data-category="summer_camp">Summer Camps</button>
+        <button class="tab" data-category="educational_website">Educational Websites</button>
+        <button class="tab" data-category="saved">Saved (<span id="saved-count">0</span>)</button>
+      </div>
+
+      <div class="filters-row">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search by title, organization, or tag..."
+          aria-label="Search opportunities"
+        />
+        <select id="country-select" aria-label="Filter by country or region">
+          <option value="all">All Countries / Regions</option>
+          <option value="Germany">Germany</option>
+          <option value="Norway">Norway</option>
+          <option value="Netherlands">Netherlands</option>
+          <option value="UK">UK</option>
+          <option value="France">France</option>
+          <option value="Europe-wide">Europe-wide</option>
+          <option value="United States">United States</option>
+          <option value="Online">Online</option>
+        </select>
+        <select id="sort-select" aria-label="Sort opportunities">
+          <option value="deadline">Sort: Deadline (Soonest)</option>
+          <option value="title">Sort: Title (A–Z)</option>
+          <option value="category">Sort: Category</option>
+        </select>
+        <label class="checkbox-label">
+          <input type="checkbox" id="hide-expired" checked />
+          Hide expired
+        </label>
+      </div>
+    </section>
+
+    <section id="cards-grid" class="cards-grid" aria-live="polite"></section>
+    <p id="empty-state" class="empty-state hidden">No opportunities match your current filters.</p>
+  </main>
+
+  <footer class="footer container">
+    <p>Hosted free on GitHub Pages · Auto-updated via GitHub Actions · Bookmarks saved locally in your browser</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
